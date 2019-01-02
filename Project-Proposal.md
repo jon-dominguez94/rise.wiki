@@ -59,8 +59,11 @@ At the end of a work review period it is difficult to recall all the great thing
 ### Wireframes
 
 ![Image description](https://s3-us-west-1.amazonaws.com/instapx-dev/Picture1.png)
+
 ![Image description](https://s3-us-west-1.amazonaws.com/instapx-dev/Picture2.png)
+
 ![Image description](https://s3-us-west-1.amazonaws.com/instapx-dev/Picture3.png)
+
 ![Image description](https://s3-us-west-1.amazonaws.com/instapx-dev/Picture4.png)
 
 
