@@ -169,8 +169,9 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `description`         | text   | not null
 `importance`         | integer   | not null
-`goal_id`         | integer   | not null, indexed, foreign key
-`role_id`         | integer   | not null, indexed, foreign key
+`goal_id`         | integer   | indexed, foreign key
+`role_id`         | integer   | indexed, foreign key
+`report_id`         | integer   | indexed, foreign key
 `created_at`      | string    | not null
 `updated_at`      | string    | not null
 
